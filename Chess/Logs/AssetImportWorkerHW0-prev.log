@@ -1,0 +1,1535 @@
+Unity Editor version:    6000.5.3f1 (c2eb47b3a2a9)
+Branch:                  6000.5/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #1 SMP PREEMPT_DYNAMIC Sat Jul  4 19:20:12 UTC 2026
+Kernel version:          7.1.3-200.fc44.x86_64
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        7547 MB
+Date:                    2026-07-24T08:39:42Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-shrawan" at "2026-07-24T08:39:42.529376Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-shrawan"
+[Licensing::IpcConnector] LicenseClient-shrawan channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-shrawan-6000.5.3" at "2026-07-24T08:39:42.541222Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              82807795a75249e6b8a478f2f6cd72c5
+  Correlation Id:          ac4aa003be1ba015b1456d529407031f
+  External correlation Id: 8012481209723923558
+  Machine Id:              Wt5Wt4VS2GEJV+qWpO52hfAPlhQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-shrawan-6000.5.3" (connect: 0.00s, validation: 0.03s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-shrawan-6000.5.3-notifications" at "2026-07-24T08:39:42.571101Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+Selected window backend: (null) 
+Gtk-Message: 14:24:43.185: Failed to load module "canberra-gtk-module"
+Gtk-Message: 14:24:43.185: Failed to load module "pk-gtk-module"
+Gtk-Message: 14:24:43.189: Failed to load module "canberra-gtk-module"
+Gtk-Message: 14:24:43.189: Failed to load module "pk-gtk-module"
+Desktop is 3456 x 2160 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+/home/shrawan/Project/game_dev/Chess
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+39165
+-parentPid
+22204
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+f710912d-1a6e-49c8-99a3-653fb5a6a6bf
+-analyticsLocalProjectId
+9447accfbb4974cfb84b733e43c77c60
+-licensingIpc
+LicenseClient-shrawan
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-vulkan
+Successfully changed project path to: /home/shrawan/Project/game_dev/Chess
+/home/shrawan/Project/game_dev/Chess
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [140400155781824]  Target information:
+
+Player connection [140400155781824]  * "[IP] 192.168.2.163 [Port] 0 [Flags] 2 [Guid] 1926721573 [EditorId] 1926721573 [Version] 1048832 [Id] LinuxEditor(16,192.168.2.163) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [140400155781824]  * "[IP] 172.18.0.1 [Port] 0 [Flags] 2 [Guid] 1926721573 [EditorId] 1926721573 [Version] 1048832 [Id] LinuxEditor(16,192.168.2.163) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [140400155781824]  * "[IP] 172.17.0.1 [Port] 0 [Flags] 2 [Guid] 1926721573 [EditorId] 1926721573 [Version] 1048832 [Id] LinuxEditor(16,192.168.2.163) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [140400155781824] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [140400155781824] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 17.24 ms, found 1 plugins.
+Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
+[Subsystems] Discovering subsystems at path /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/shrawan/Project/game_dev/Chess/Assets
+Forcing GfxDevice: Vulkan
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+[vulkan] LoadVulkanLibrary libvulkan.so.1[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkCreateInstance
+[vulkan] Loaded instance function vkEnumerateInstanceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateInstanceLayerProperties
+[vulkan] Loaded instance function vkEnumerateInstanceVersion
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x55696a207d10 [0]: "Intel(R) Iris(R) Xe Graphics (ADL GT2)" deviceType=1 vendorID=8086 deviceID=46a6
+[Vulkan init] Physical Device 0x55696a207d80 [1]: "Intel(R) Iris(R) Xe Graphics (ADL GT2)" deviceType=1 vendorID=8086 deviceID=46a6
+[Vulkan init] Physical Device 0x55696a207f00 [2]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Physical Device 0x55696a208860 [3]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+Vulkan detection: 2
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[vulkan] Loaded instance function vkGetDeviceProcAddr
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties
+[vulkan] Loaded instance function vkCreateDevice
+[vulkan] Loaded instance function vkEnumerateDeviceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateDeviceLayerProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties
+[vulkan] Loaded instance function vkDestroySurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceSupportKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceCapabilitiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceFormatsKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfacePresentModesKHR
+[vulkan] Loaded instance function vkCreateSwapchainKHR
+[vulkan] Loaded instance function vkDestroySwapchainKHR
+[vulkan] Loaded instance function vkGetSwapchainImagesKHR
+[vulkan] Loaded instance function vkAcquireNextImageKHR
+[vulkan] Loaded instance function vkQueuePresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPlanePropertiesKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneSupportedDisplaysKHR
+[vulkan] Loaded instance function vkGetDisplayModePropertiesKHR
+[vulkan] Loaded instance function vkCreateDisplayModeKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneCapabilitiesKHR
+[vulkan] Loaded instance function vkCreateDisplayPlaneSurfaceKHR
+[vulkan] Loaded instance function vkCreateSharedSwapchainsKHR
+[vulkan] Loaded instance function vkCreateXlibSurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceXlibPresentationSupportKHR
+[vulkan] Loaded instance function vkSetHdrMetadataEXT
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetSemaphoreFdKHR
+[vulkan] Loaded instance function vkImportSemaphoreFdKHR
+[vulkan] Loaded instance function vkGetFenceFdKHR
+[vulkan] Loaded instance function vkImportFenceFdKHR
+[vulkan] Loaded instance function vkCreateSamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkDestroySamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkBindBufferMemory2KHR
+[vulkan] Loaded instance function vkBindImageMemory2KHR
+[vulkan] Loaded instance function vkWaitForPresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalSemaphorePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalFencePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFragmentShadingRatesKHR
+[vulkan] Loaded instance function vkSetDebugUtilsObjectNameEXT
+[vulkan] Loaded instance function vkSetDebugUtilsObjectTagEXT
+[vulkan] Loaded instance function vkQueueBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueInsertDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x55696a200ae0 [0]: "Intel(R) Iris(R) Xe Graphics (ADL GT2)" deviceType=1 vendorID=8086 deviceID=46a6
+[Vulkan init] Physical Device 0x55696a200ab0 [1]: "Intel(R) Iris(R) Xe Graphics (ADL GT2)" deviceType=1 vendorID=8086 deviceID=46a6
+[Vulkan init] Physical Device 0x55696a200c00 [2]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Physical Device 0x55696a20efa0 [3]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Selected physical device 0x55696a200ae0
+[Vulkan init] Graphics queue count=1
+[Vulkan init] extensions: count=188
+[Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_border_color_swizzle [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_indexing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_acquire_unmodified [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_dma_buf [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_host [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_fragment_shader_interlock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_graphics_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_hdr_metadata [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_image_copy [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_query_reset [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_2d_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_drm_format_modifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_sliced_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_view_min_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_inline_uniform_block [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_dithering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_vertex_attributes [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_load_store_op_none [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_map_memory_placed [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_budget [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_multi_draw [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_nested_command_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_non_seamless_cube_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pci_bus_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_physical_device_drm [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_cache_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_protected_access [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_post_depth_coverage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_present_timing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitive_topology_list_restart [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitives_generated_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_private_data [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_provoking_vertex [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_queue_family_foreign [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sample_locations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sampler_filter_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_scalar_block_layout [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_separate_stencil_usage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_demote_to_helper_invocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_image_atomic_int64 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_module_identifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_object [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_replicated_composites [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_stencil_export [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_vote [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_uniform_buffer_unsized_array [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_viewport_index_layer [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_subgroup_size_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_texel_buffer_alignment [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_tooling_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_transform_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_input_dynamic_state [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_2plane_444_formats [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_image_arrays [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_decorate_string [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_hlsl_functionality1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_user_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_INTEL_shader_integer_functions2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_16bit_storage [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_8bit_storage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_bind_memory2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_copy_commands2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_create_renderpass2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dedicated_allocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_deferred_host_operations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_stencil_resolve [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_descriptor_update_template [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_format_feature_flags2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shading_rate [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_memory_requirements2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_image_format_list [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_imageless_framebuffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_incremental_present [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_internally_synchronized_queues [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_load_store_op_none [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance1 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance10 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance5 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance6 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance7 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_map_memory2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_multiview [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_binary [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_executable_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_push_descriptor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_relaxed_block_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_mirror_clamp_to_edge [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_ycbcr_conversion [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_separate_depth_stencil_layouts [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_atomic_int64 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_clock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_draw_parameters [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_expect_assume [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float16_int8 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_integer_dot_product [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_maximal_reconvergence [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_non_semantic_info [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_quad_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_relaxed_extended_instruction [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_extended_types [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_rotate [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_uniform_control_flow [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_terminate_invocation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_untyped_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_spirv_1_4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_storage_buffer_storage_class [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_mutable_format [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_synchronization2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_timeline_semaphore [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_uniform_buffer_standard_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_variable_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vulkan_memory_model [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_workgroup_memory_explicit_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_zero_initialize_workgroup_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_MESA_image_alignment_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_mutable_descriptor_type [enabled=0, external=0]
+[vulkan] Loaded device function vkDestroyDevice
+[vulkan] Loaded device function vkGetDeviceQueue
+[vulkan] Loaded device function vkQueueSubmit
+[vulkan] Loaded device function vkQueueWaitIdle
+[vulkan] Loaded device function vkDeviceWaitIdle
+[vulkan] Loaded device function vkAllocateMemory
+[vulkan] Loaded device function vkFreeMemory
+[vulkan] Loaded device function vkMapMemory
+[vulkan] Loaded device function vkUnmapMemory
+[vulkan] Loaded device function vkFlushMappedMemoryRanges
+[vulkan] Loaded device function vkInvalidateMappedMemoryRanges
+[vulkan] Loaded device function vkGetDeviceMemoryCommitment
+[vulkan] Loaded device function vkBindBufferMemory
+[vulkan] Loaded device function vkBindImageMemory
+[vulkan] Loaded device function vkGetBufferMemoryRequirements
+[vulkan] Loaded device function vkGetImageMemoryRequirements
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements
+[vulkan] Loaded device function vkQueueBindSparse
+[vulkan] Loaded device function vkCreateFence
+[vulkan] Loaded device function vkDestroyFence
+[vulkan] Loaded device function vkResetFences
+[vulkan] Loaded device function vkGetFenceStatus
+[vulkan] Loaded device function vkWaitForFences
+[vulkan] Loaded device function vkCreateSemaphore
+[vulkan] Loaded device function vkDestroySemaphore
+[vulkan] Loaded device function vkCreateEvent
+[vulkan] Loaded device function vkDestroyEvent
+[vulkan] Loaded device function vkGetEventStatus
+[vulkan] Loaded device function vkSetEvent
+[vulkan] Loaded device function vkResetEvent
+[vulkan] Loaded device function vkCreateQueryPool
+[vulkan] Loaded device function vkDestroyQueryPool
+[vulkan] Loaded device function vkGetQueryPoolResults
+[vulkan] Loaded device function vkCreateBuffer
+[vulkan] Loaded device function vkDestroyBuffer
+[vulkan] Loaded device function vkCreateBufferView
+[vulkan] Loaded device function vkDestroyBufferView
+[vulkan] Loaded device function vkCreateImage
+[vulkan] Loaded device function vkDestroyImage
+[vulkan] Loaded device function vkGetImageSubresourceLayout
+[vulkan] Loaded device function vkCreateImageView
+[vulkan] Loaded device function vkDestroyImageView
+[vulkan] Loaded device function vkCreateShaderModule
+[vulkan] Loaded device function vkDestroyShaderModule
+[vulkan] Loaded device function vkCreatePipelineCache
+[vulkan] Loaded device function vkDestroyPipelineCache
+[vulkan] Loaded device function vkGetPipelineCacheData
+[vulkan] Loaded device function vkMergePipelineCaches
+[vulkan] Loaded device function vkCreateGraphicsPipelines
+[vulkan] Loaded device function vkCreateComputePipelines
+[vulkan] Loaded device function vkDestroyPipeline
+[vulkan] Loaded device function vkCreatePipelineLayout
+[vulkan] Loaded device function vkDestroyPipelineLayout
+[vulkan] Loaded device function vkCreateSampler
+[vulkan] Loaded device function vkDestroySampler
+[vulkan] Loaded device function vkCreateDescriptorSetLayout
+[vulkan] Loaded device function vkDestroyDescriptorSetLayout
+[vulkan] Loaded device function vkCreateDescriptorPool
+[vulkan] Loaded device function vkDestroyDescriptorPool
+[vulkan] Loaded device function vkResetDescriptorPool
+[vulkan] Loaded device function vkAllocateDescriptorSets
+[vulkan] Loaded device function vkFreeDescriptorSets
+[vulkan] Loaded device function vkUpdateDescriptorSets
+[vulkan] Loaded device function vkCreateFramebuffer
+[vulkan] Loaded device function vkDestroyFramebuffer
+[vulkan] Loaded device function vkCreateRenderPass
+[vulkan] Loaded device function vkDestroyRenderPass
+[vulkan] Loaded device function vkGetRenderAreaGranularity
+[vulkan] Loaded device function vkCreateCommandPool
+[vulkan] Loaded device function vkDestroyCommandPool
+[vulkan] Loaded device function vkResetCommandPool
+[vulkan] Loaded device function vkAllocateCommandBuffers
+[vulkan] Loaded device function vkFreeCommandBuffers
+[vulkan] Loaded device function vkBeginCommandBuffer
+[vulkan] Loaded device function vkEndCommandBuffer
+[vulkan] Loaded device function vkResetCommandBuffer
+[vulkan] Loaded device function vkCmdBindPipeline
+[vulkan] Loaded device function vkCmdSetViewport
+[vulkan] Loaded device function vkCmdSetScissor
+[vulkan] Loaded device function vkCmdSetLineWidth
+[vulkan] Loaded device function vkCmdSetDepthBias
+[vulkan] Loaded device function vkCmdSetBlendConstants
+[vulkan] Loaded device function vkCmdSetDepthBounds
+[vulkan] Loaded device function vkCmdSetStencilCompareMask
+[vulkan] Loaded device function vkCmdSetStencilWriteMask
+[vulkan] Loaded device function vkCmdSetStencilReference
+[vulkan] Loaded device function vkCmdBindDescriptorSets
+[vulkan] Loaded device function vkCmdBindIndexBuffer
+[vulkan] Loaded device function vkCmdBindVertexBuffers
+[vulkan] Loaded device function vkCmdDraw
+[vulkan] Loaded device function vkCmdDrawIndexed
+[vulkan] Loaded device function vkCmdDrawIndirect
+[vulkan] Loaded device function vkCmdDrawIndexedIndirect
+[vulkan] Loaded device function vkCmdDispatch
+[vulkan] Loaded device function vkCmdDispatchIndirect
+[vulkan] Loaded device function vkCmdCopyBuffer
+[vulkan] Loaded device function vkCmdCopyImage
+[vulkan] Loaded device function vkCmdBlitImage
+[vulkan] Loaded device function vkCmdCopyBufferToImage
+[vulkan] Loaded device function vkCmdCopyImageToBuffer
+[vulkan] Loaded device function vkCmdUpdateBuffer
+[vulkan] Loaded device function vkCmdFillBuffer
+[vulkan] Loaded device function vkCmdClearColorImage
+[vulkan] Loaded device function vkCmdClearDepthStencilImage
+[vulkan] Loaded device function vkCmdClearAttachments
+[vulkan] Loaded device function vkCmdResolveImage
+[vulkan] Loaded device function vkCmdSetEvent
+[vulkan] Loaded device function vkCmdResetEvent
+[vulkan] Loaded device function vkCmdWaitEvents
+[vulkan] Loaded device function vkCmdPipelineBarrier
+[vulkan] Loaded device function vkCmdBeginQuery
+[vulkan] Loaded device function vkCmdEndQuery
+[vulkan] Loaded device function vkCmdResetQueryPool
+[vulkan] Loaded device function vkCmdWriteTimestamp
+[vulkan] Loaded device function vkCmdCopyQueryPoolResults
+[vulkan] Loaded device function vkCmdPushConstants
+[vulkan] Loaded device function vkCmdBeginRenderPass
+[vulkan] Loaded device function vkCmdNextSubpass
+[vulkan] Loaded device function vkCmdEndRenderPass
+[vulkan] Loaded device function vkCmdExecuteCommands
+[vulkan] Loaded device function vkGetImageMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetBufferMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements2KHR
+[vulkan] Loaded device function vkCreateDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkDestroyDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkUpdateDescriptorSetWithTemplateKHR
+[vulkan] Loaded device function vkCmdBeginRenderPass2KHR
+[vulkan] Loaded device function vkCmdEndRenderPass2KHR
+[vulkan] Loaded device function vkCmdNextSubpass2KHR
+[vulkan] Loaded device function vkCreateRenderPass2KHR
+[vulkan] Loaded device function vkCmdSetVertexInputEXT
+[vulkan] Loaded device function vkCmdSetFragmentShadingRateKHR
+[vulkan] Failed to load device function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Loaded instance function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Failed to load device function vkDebugMarkerSetObjectTagEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectTagEXT
+[vulkan] Failed to load device function vkDebugMarkerSetObjectNameEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectNameEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerBeginEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerBeginEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerEndEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
+Vulkan API version 1.1.0 (1.4.354 supported by driver, 1.1.0 requested)
+Vulkan vendor=[Intel] id=[8086]
+Vulkan renderer=[Intel(R) Iris(R) Xe Graphics (ADL GT2)] id=[46a6]
+Vulkan device type 1
+Vulkan driverversion=[26.1.4 (0x06801004)] uint=[109056004]
+Vulkan driverLibraryString=[Intel open-source Mesa driver (6), Mesa 26.1.4 (git-6dfbc555b4)]
+Vulkan PSO: Cache data successfully loaded [size=65224,path=/home/shrawan/.var/app/com.unity.UnityHub/cache/tmp/DefaultCompany/Chess/vulkan_pso_cache.bin]
+Initialize mono
+Mono path[0] = '/home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Managed'
+Mono path[1] = '/home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56514
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.005851 seconds.
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.028 seconds
+Domain Reload Profiling: 2391ms
+	BeginReloadAssembly (310ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (40ms)
+	initialDomainReloadingComplete (269ms)
+	LoadAllAssembliesAndSetupDomain (728ms)
+		LoadAssemblies (307ms)
+		AnalyzeDomain (465ms)
+			TypeCache.Refresh (462ms)
+				TypeCache.ScanAssembly (429ms)
+	FinalizeReload (1032ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (193ms)
+			ProcessInitializeOnLoadAttributes (249ms)
+			ProcessInitializeOnLoadMethodAttributes (304ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968465081073-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 5.14 ms, found 1 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.901 seconds
+Domain Reload Profiling: 3794ms
+	BeginReloadAssembly (328ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (93ms)
+	LoadAllAssembliesAndSetupDomain (1426ms)
+		LoadAssemblies (689ms)
+		AnalyzeDomain (626ms)
+			TypeCache.Refresh (364ms)
+				TypeCache.ScanAssembly (334ms)
+			BuildScriptInfoCaches (243ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (1905ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (257ms)
+			ProcessInitializeOnLoadAttributes (670ms)
+			ProcessInitializeOnLoadMethodAttributes (477ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+AutoLocale: current locale expects 'C' but got 'en_US.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.08 seconds
+Curl error 3: URL rejected: Error
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7161 unused Assets / (8.1 MB). Loaded Objects now: 8027.
+Memory consumption went from 198.3 MB to 190.2 MB.
+Total: 66.403960 ms (FindLiveObjects: 17.834402 ms CreateObjectMapping: 10.245652 ms MarkObjects: 27.078123 ms  DeleteObjects: 11.242067 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8027.
+Memory consumption went from 191.4 MB to 188.8 MB.
+Total: 16.833966 ms (FindLiveObjects: 0.648570 ms CreateObjectMapping: 2.196064 ms MarkObjects: 12.977601 ms  DeleteObjects: 1.009213 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:39:54.460146Z
+  Time since last request: 17506.6094230460003 seconds.
+  importAddress: GUID: 4b1d9da391c9d34ff84543c09353851b - Path: Assets/Objects/ChessPiece.prefab - Importer: PreviewImporter
+Importing 'GUID: 4b1d9da391c9d34ff84543c09353851b - Path: Assets/Objects/ChessPiece.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4b1d9da391c9d34ff84543c09353851b' -> (Import Result ID: '050598690efb40d51226918a7921a83d') in 0.915 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55a99edba48887fad5957c34c7beeac8 DependenciesID=a6201d3b0e271ba78f38a5d6dc2a2041 StaticDependenciesID=196ac3a2a5e20723dc816adc176e241d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 30
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:40:20.882985Z
+  Time since last request: 25.476093088 seconds.
+  importAddress: GUID: 2424e8ba98083f4ceae4bfe86b5de950 - Path: Assets/Scripts/ChessPiece.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2424e8ba98083f4ceae4bfe86b5de950 - Path: Assets/Scripts/ChessPiece.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2424e8ba98083f4ceae4bfe86b5de950' -> (Import Result ID: '808703cf6e29575fefd70e162c86631f') in 0.237 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6701ec1ac357d05521d5740d7219a339 DependenciesID=f2e2d697b7cf96dccee29abc68531ee7 StaticDependenciesID=dc628a0aaf32c0b1ef2857fdf17bf887 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:41:42.51566Z
+  Time since last request: 81.348030919 seconds.
+  importAddress: GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter
+Importing 'GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 00000000000000003000000000000000' -> (Import Result ID: '77ee87933e60b7083c9a5728a9d7e392') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9de5dacb787dcd7900ea87c9e19fd79 DependenciesID=0c14f80241a706e2be9210c1edc9199d StaticDependenciesID=013014b5d4146774baa6d10045ed85e6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Refreshing native plugins compatible for Editor in 2.02 ms, found 1 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.6 MB). Loaded Objects now: 8131.
+Memory consumption went from 194.4 MB to 191.8 MB.
+Total: 38.356259 ms (FindLiveObjects: 1.079195 ms CreateObjectMapping: 1.867781 ms MarkObjects: 34.264485 ms  DeleteObjects: 1.142284 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:41:55.107572Z
+  Time since last request: 12.557576154 seconds.
+  importAddress: GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: PreviewImporter
+Importing 'GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6e93b1accc88a28b79ddb7478a332073' -> (Import Result ID: 'c2ca9d4f476a19dee016b3cf037b6604') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=818c1a205b7c2c78f2d17dbf126278db DependenciesID=8270faf39acd204efc7bde8d31536965 StaticDependenciesID=21c2d61665c9a11b3feacf1f4fb11749 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:41:55.844892Z
+  Time since last request: 0.677290562 seconds.
+  importAddress: GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6e93b1accc88a28b79ddb7478a332073' -> (Import Result ID: 'a61957b08e87ed565ea3fb8fdae9b531') in 0.129 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fc2ccf6c91ce8613ecaf353978fc49b DependenciesID=3093904b361c3d29c7124095811053b6 StaticDependenciesID=ffb7090fddeee87a6a96bdba0cefe26d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:07.461174Z
+  Time since last request: 11.439313807 seconds.
+  importAddress: GUID: 1de299e79725d6230ae16a0dc78b76fc - Path: Assets/Sprites/MovePlate.png - Importer: PreviewImporter
+Importing 'GUID: 1de299e79725d6230ae16a0dc78b76fc - Path: Assets/Sprites/MovePlate.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1de299e79725d6230ae16a0dc78b76fc' -> (Import Result ID: 'b72e0841ad3bf2358f411ab018dcc9d0') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35e1f0d982ccf8161141efa8721f3432 DependenciesID=9d03d045a74a1dcde9d256bc09a864bc StaticDependenciesID=1f22269be1f7b41586b97075cbbf9b39 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:13.047215Z
+  Time since last request: 5.50229905 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/NewMonoBehaviourScript.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/NewMonoBehaviourScript.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: 'a542470ce7217ebe6201f29cbe5390dd') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=bfdf7d8e143dc38524e6e8a714fa2652 StaticDependenciesID=d4203c5fa1cbac200fccc923a5d9906a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7144 unused Assets / (6.6 MB). Loaded Objects now: 8135.
+Memory consumption went from 198.9 MB to 192.3 MB.
+Total: 26.206926 ms (FindLiveObjects: 1.304666 ms CreateObjectMapping: 5.555035 ms MarkObjects: 14.212828 ms  DeleteObjects: 5.131742 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.09508Z
+  Time since last request: 10.018370087 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: 'c9b55e30b5d23eefff7d09b0318f0093') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63590acc958fe2543840748678987980 DependenciesID=c2410c0a01f795a8d572e1adde3bae33 StaticDependenciesID=c4c6b650248d68e7c803b6e4964535f6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.143668Z
+  Time since last request: 0.020507377 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.245426Z
+  Time since last request: 0.078261595 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.358264Z
+  Time since last request: 0.088231364 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.391625Z
+  Time since last request: 0.009467015 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.4165Z
+  Time since last request: 0.002984799 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.454706Z
+  Time since last request: 0.015149802 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.480435Z
+  Time since last request: 0.003416749 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.526826Z
+  Time since last request: 0.025243187 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.555201Z
+  Time since last request: 0.005275353 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.598985Z
+  Time since last request: 0.022061889 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.62845Z
+  Time since last request: 0.004638247 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.670215Z
+  Time since last request: 0.01211962 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.720863Z
+  Time since last request: 0.015539476 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.768612Z
+  Time since last request: 0.019588756 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.798885Z
+  Time since last request: 0.000975982 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.839165Z
+  Time since last request: 0.014041527 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.865184Z
+  Time since last request: 0.002603811 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.90372Z
+  Time since last request: 0.01659024 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.927406Z
+  Time since last request: 0.002713242 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:23.972581Z
+  Time since last request: 0.023945979 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.005814Z
+  Time since last request: 0.00925881 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.041805Z
+  Time since last request: 0.007940055 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.067582Z
+  Time since last request: 0.001273257 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.110984Z
+  Time since last request: 0.017496038 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.141378Z
+  Time since last request: 0.003105867 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.179879Z
+  Time since last request: 0.013807473 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.209445Z
+  Time since last request: 0.006337844 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.252671Z
+  Time since last request: 0.018597157 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.28953Z
+  Time since last request: 0.009494942 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.329496Z
+  Time since last request: 0.010401643 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.353928Z
+  Time since last request: 0.002238369 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.396081Z
+  Time since last request: 0.021320287 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.422301Z
+  Time since last request: 0.001723773 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.464348Z
+  Time since last request: 0.022458142 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.493614Z
+  Time since last request: 0.007267444 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.519059Z
+  Time since last request: 0.004367493 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.557755Z
+  Time since last request: 0.017898844 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.582199Z
+  Time since last request: 0.00157489 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.621473Z
+  Time since last request: 0.011541034 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.651572Z
+  Time since last request: 0.003413256 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.673746Z
+  Time since last request: 0.000909583 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.704049Z
+  Time since last request: 0.009202963 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.735517Z
+  Time since last request: 0.01003866 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.768155Z
+  Time since last request: 0.006805622 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.795564Z
+  Time since last request: 0.003661395 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.828718Z
+  Time since last request: 0.011876949 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.854027Z
+  Time since last request: 0.003622385 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.894353Z
+  Time since last request: 0.017314131 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.916009Z
+  Time since last request: 0.000883733 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.953504Z
+  Time since last request: 0.017216426 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:24.982962Z
+  Time since last request: 0.009680833 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.009146Z
+  Time since last request: 0.001525886 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.039965Z
+  Time since last request: 0.007553884 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.066182Z
+  Time since last request: 0.005478955 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.103216Z
+  Time since last request: 0.016420353 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.13687Z
+  Time since last request: 0.012526144 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.170624Z
+  Time since last request: 0.013173729 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.205127Z
+  Time since last request: 0.012201252 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.234206Z
+  Time since last request: 0.00849617 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.263079Z
+  Time since last request: 0.008362765 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.294227Z
+  Time since last request: 0.009751847 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.321523Z
+  Time since last request: 0.005590994 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.35179Z
+  Time since last request: 0.009924278 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.384098Z
+  Time since last request: 0.012003307 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.414896Z
+  Time since last request: 0.010169172 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.445462Z
+  Time since last request: 0.009318221 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:25.480493Z
+  Time since last request: 0.014983352 seconds.
+  importAddress: GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter
+Importing 'GUID: b51b63b291bb017ca89102d32109b78c - Path: Assets/Scripts/MovePlate.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51b63b291bb017ca89102d32109b78c' -> (Import Result ID: '08690d6a14ecd60a59c45b1b37a7a3f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff24258b6a91becd5efe96a99e4b8e1 DependenciesID=fc08f28da907245d8b66e01f35fc8440 StaticDependenciesID=76fd489183a116f1574c72df212e1bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 4.95 ms, found 1 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.196 seconds
+Domain Reload Profiling: 3142ms
+	BeginReloadAssembly (647ms)
+		DisableScriptedObjects (63ms)
+		CreateAndSetChildDomain (193ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (1175ms)
+		LoadAssemblies (811ms)
+		AnalyzeDomain (431ms)
+			TypeCache.Refresh (29ms)
+			BuildScriptInfoCaches (380ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1197ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (140ms)
+			ProcessInitializeOnLoadAttributes (492ms)
+			ProcessInitializeOnLoadMethodAttributes (178ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7159 unused Assets / (6.8 MB). Loaded Objects now: 8066.
+Memory consumption went from 201.6 MB to 194.8 MB.
+Total: 24.100272 ms (FindLiveObjects: 2.024123 ms CreateObjectMapping: 5.531056 ms MarkObjects: 11.841350 ms  DeleteObjects: 4.700205 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8066.
+Memory consumption went from 197.5 MB to 194.8 MB.
+Total: 12.076781 ms (FindLiveObjects: 0.381733 ms CreateObjectMapping: 1.552965 ms MarkObjects: 9.608188 ms  DeleteObjects: 0.532366 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:42:51.543883Z
+  Time since last request: 26.042750892 seconds.
+  importAddress: GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: PreviewImporter
+Importing 'GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6e93b1accc88a28b79ddb7478a332073' -> (Import Result ID: '9f9c91d8e4e4b96675a08099b4b0d712') in 0.492 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=818c1a205b7c2c78f2d17dbf126278db DependenciesID=baab17bc40f03b4a306b18673f5b727b StaticDependenciesID=335ef66a340c8901c38fd0da7b3e0689 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8158.
+Memory consumption went from 198.1 MB to 195.5 MB.
+Total: 19.077928 ms (FindLiveObjects: 0.872815 ms CreateObjectMapping: 2.300673 ms MarkObjects: 14.953328 ms  DeleteObjects: 0.947502 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:43:35.836236Z
+  Time since last request: 43.780274468 seconds.
+  importAddress: GUID: 4b1d9da391c9d34ff84543c09353851b - Path: Assets/Objects/ChessPiece.prefab - Importer: PreviewImporter
+Importing 'GUID: 4b1d9da391c9d34ff84543c09353851b - Path: Assets/Objects/ChessPiece.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4b1d9da391c9d34ff84543c09353851b' -> (Import Result ID: '6bf615e4b2436b1e743f1a8fc0ff2567') in 0.125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55a99edba48887fad5957c34c7beeac8 DependenciesID=88fec62dfc4c2244de250d2bb0f128d8 StaticDependenciesID=e2b607c4e692ad9a7fb869a0e851181c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:43:39.765747Z
+  Time since last request: 3.775696828 seconds.
+  importAddress: GUID: 4b1d9da391c9d34ff84543c09353851b - Path: Assets/Objects/ChessPiece.prefab - Importer: PreviewImporter
+Importing 'GUID: 4b1d9da391c9d34ff84543c09353851b - Path: Assets/Objects/ChessPiece.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4b1d9da391c9d34ff84543c09353851b' -> (Import Result ID: 'b9de87058e78dd101de6d4b78e51562a') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55a99edba48887fad5957c34c7beeac8 DependenciesID=54cdce0cbdeb8dd778f6c44e95115571 StaticDependenciesID=d741a660cb56a29b671d2f3f4fce2068 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 39
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-24T08:45:25.131326Z
+  Time since last request: 105.32513899600001 seconds.
+  importAddress: GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6e93b1accc88a28b79ddb7478a332073 - Path: Assets/Objects/MovePlate_0.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6e93b1accc88a28b79ddb7478a332073' -> (Import Result ID: 'f7cbfe67e7c6bb7c470a76d8453c723a') in 0.318 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c34812a791c5855dcf99f778d0a6fe05 DependenciesID=57798fdc383b6f3d2d4f656d2d4740e0 StaticDependenciesID=f645389edbd13f0f56bd948c54e31bd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Refreshing native plugins compatible for Editor in 4.15 ms, found 1 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8158.
+Memory consumption went from 198.3 MB to 195.7 MB.
+Total: 74.809715 ms (FindLiveObjects: 2.059172 ms CreateObjectMapping: 3.795808 ms MarkObjects: 65.806180 ms  DeleteObjects: 3.145411 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+
+SDL leaked 2 allocations
+Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
+Vulkan PSO: data extracted [new size=65224, old size=65224, incomplete=0]
+Vulkan PSO: Pipeline cache has not changed skipping save handle[6a204bf0]
+Internal: Possible leak. All render target surfaces should be removed from IdMap when destructed using RenderTargetMap::Remove(RenderSurfaceBase* rs).
