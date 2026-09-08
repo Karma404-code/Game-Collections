@@ -1,0 +1,30 @@
+using UnityEngine;
+
+public class BoouncySurface : MonoBehaviour
+{
+    public enum ForceType
+    {
+        Additive,
+        Multiplicative,
+    }
+
+    public ForceType forceType = ForceType.Additive;
+    public float bounceStrength = 0f;
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.TryGetComponent(out Ball ball))
+        {
+            switch (forceType)
+            {
+                case ForceType.Additive:
+                    ball.speed += bounceStrength;
+                    return;
+
+                case ForceType.Multiplicative:
+                    ball.speed *= bounceStrength;
+                    return;
+            }
+        }
+    }
+}
