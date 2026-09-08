@@ -1,0 +1,31 @@
+[2026-07-24T12:14:17.415Z][INFO] Command-line: /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 225 --ipc-path /tmp/Unity-Upm-225.sock -l 2 --log-file /home/shrawan/Project/game_dev/create_with_code/Snake/Logs/upm.log
+[2026-07-24T12:14:17.461Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-225.sock).
+[2026-07-24T12:14:17.461Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-225.
+[2026-07-24T12:14:20.316Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:20.355Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:20.780Z][INFO] project:list-packages --> 200 (465 ms)
+[2026-07-24T12:14:23.984Z][INFO] project:list-packages --> 200 (3629 ms)
+[2026-07-24T12:14:24.329Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:24.341Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-24T12:14:24.349Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-07-24T12:14:24.631Z][INFO] project:list-packages --> 200 (302 ms)
+[2026-07-24T12:14:29.736Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:29.773Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:30.149Z][INFO] project:list-packages --> 200 (413 ms)
+[2026-07-24T12:14:30.212Z][INFO] project:list-packages --> 200 (439 ms)
+[2026-07-24T12:14:33.897Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:34.108Z][INFO] project:list-packages --> 200 (211 ms)
+[2026-07-24T12:14:34.460Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-24T12:14:34.468Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-07-24T12:14:41.046Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T12:14:41.348Z][INFO] project:list-packages --> 200 (302 ms)
+[2026-07-24T12:16:31.644Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
