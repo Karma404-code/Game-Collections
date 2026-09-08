@@ -1,0 +1,31 @@
+[2026-07-24T09:53:33.850Z][INFO] Command-line: /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 573 --ipc-path /tmp/Unity-Upm-573.sock -l 2 --log-file /home/shrawan/Project/game_dev/MyTetris/Logs/upm.log
+[2026-07-24T09:53:33.885Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-573.sock).
+[2026-07-24T09:53:33.886Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-573.
+[2026-07-24T09:53:36.648Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:36.668Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:37.084Z][INFO] project:list-packages --> 200 (437 ms)
+[2026-07-24T09:53:40.196Z][INFO] project:list-packages --> 200 (3528 ms)
+[2026-07-24T09:53:40.570Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:40.581Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-24T09:53:40.593Z][INFO] config:project:get-registries --> 200 (12 ms)
+[2026-07-24T09:53:40.877Z][INFO] project:list-packages --> 200 (307 ms)
+[2026-07-24T09:53:46.124Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:46.155Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:46.418Z][INFO] project:list-packages --> 200 (294 ms)
+[2026-07-24T09:53:46.511Z][INFO] project:list-packages --> 200 (356 ms)
+[2026-07-24T09:53:49.827Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:50.009Z][INFO] project:list-packages --> 200 (181 ms)
+[2026-07-24T09:53:50.623Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-24T09:53:50.630Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-07-24T09:53:57.938Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-24T09:53:58.243Z][INFO] project:list-packages --> 200 (305 ms)
+[2026-07-24T10:09:22.818Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
