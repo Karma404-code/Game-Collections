@@ -1,0 +1,31 @@
+[2026-07-23T03:46:19.736Z][INFO] Command-line: /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 3272 --ipc-path /tmp/Unity-Upm-3272.sock -l 2 --log-file /home/shrawan/Project/game_dev/automata/Logs/upm.log
+[2026-07-23T03:46:19.774Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-3272.sock).
+[2026-07-23T03:46:19.774Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-3272.
+[2026-07-23T03:46:22.498Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:22.518Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:22.911Z][INFO] project:list-packages --> 200 (413 ms)
+[2026-07-23T03:46:26.124Z][INFO] project:list-packages --> 200 (3607 ms)
+[2026-07-23T03:46:26.446Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:26.462Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-23T03:46:26.477Z][INFO] config:project:get-registries --> 200 (15 ms)
+[2026-07-23T03:46:26.805Z][INFO] project:list-packages --> 200 (359 ms)
+[2026-07-23T03:46:31.174Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:31.232Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:31.599Z][INFO] project:list-packages --> 200 (424 ms)
+[2026-07-23T03:46:31.653Z][INFO] project:list-packages --> 200 (422 ms)
+[2026-07-23T03:46:35.704Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:35.930Z][INFO] project:list-packages --> 200 (225 ms)
+[2026-07-23T03:46:36.257Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-23T03:46:36.262Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-07-23T03:46:42.389Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:46:42.633Z][INFO] project:list-packages --> 200 (244 ms)
+[2026-07-23T03:47:38.696Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
