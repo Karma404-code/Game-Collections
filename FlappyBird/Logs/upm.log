@@ -1,0 +1,31 @@
+[2026-07-23T03:44:41.556Z][INFO] Command-line: /home/shrawan/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 2726 --ipc-path /tmp/Unity-Upm-2726.sock -l 2 --log-file /home/shrawan/Project/game_dev/flappyCircle/Logs/upm.log
+[2026-07-23T03:44:41.593Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-2726.sock).
+[2026-07-23T03:44:41.593Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-2726.
+[2026-07-23T03:44:44.309Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:44:44.331Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:44:44.754Z][INFO] project:list-packages --> 200 (445 ms)
+[2026-07-23T03:44:48.079Z][INFO] project:list-packages --> 200 (3748 ms)
+[2026-07-23T03:44:48.383Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:44:48.397Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-23T03:44:48.408Z][INFO] config:project:get-registries --> 200 (12 ms)
+[2026-07-23T03:44:48.707Z][INFO] project:list-packages --> 200 (324 ms)
+[2026-07-23T03:44:52.955Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:44:52.986Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:44:53.303Z][INFO] project:list-packages --> 200 (349 ms)
+[2026-07-23T03:44:53.350Z][INFO] project:list-packages --> 200 (364 ms)
+[2026-07-23T03:44:56.820Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:44:57.010Z][INFO] project:list-packages --> 200 (190 ms)
+[2026-07-23T03:44:57.344Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-23T03:44:57.351Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-07-23T03:45:03.920Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-23T03:45:04.200Z][INFO] project:list-packages --> 200 (279 ms)
+[2026-07-23T03:46:00.455Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
